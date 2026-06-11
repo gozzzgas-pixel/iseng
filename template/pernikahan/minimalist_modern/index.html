@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pernikahan Romeo & Juliet | Minimalist Editorial</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div id="particles-js" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none;"></div>
+
+    <!-- Cover Overlay -->
+    <div id="cover" class="cover-screen">
+        <div class="cover-content fade-up">
+            <p class="subtitle">PERNIKAHAN</p>
+            <h1 class="title">R & J</h1>
+            <p class="date">Sabtu, 28 Oktober 2028</p>
+            
+            <div class="guest-info">
+                <p>Kepada Yth,</p>
+                <h3 id="guest-name">Nama Tamu</h3>
+            </div>
+            
+            <button id="open-btn" class="btn-primary">Buka Undangan</button>
+        </div>
+    </div>
+
+    <!-- Main Content (Hidden initially) -->
+    <main id="main-content" class="hidden">
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container fade-up" style="position: relative; z-index: 2;">
+                <p class="subtitle">KAMI AKAN MENIKAH</p>
+                <h2 class="title editorial-title">Romeo <br> <i>&</i> Juliet</h2>
+                <p class="date">28 . 10 . 2028</p>
+            </div>
+        </section>
+
+        <!-- Quote Section -->
+        <section class="quote">
+            <div class="container fade-up">
+                <p class="arabic-text" dir="rtl">وَمِنْ ءَايَٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِى ذَٰلِكَ لَءَايَٰتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</p>
+                <p class="text-quote">"Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu isteri-isteri dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya diantaramu rasa kasih dan sayang."</p>
+                <p class="quote-source">QS. Ar-Rum: 21</p>
+            </div>
+        </section>
+
+        <!-- Couple Section (Editorial Asymmetric Layout) -->
+        <section class="couple">
+            <div class="container">
+                <div class="editorial-grid">
+                    <div class="person fade-up offset-down">
+                        <div class="photo-portrait">
+                            <div class="photo-inner" style="background-image: url('assets/images/minimalist_groom_1781164854582.png');"></div>
+                        </div>
+                        <h3 class="name">Romeo Montague</h3>
+                        <p class="parents">Putra dari Bpk. Montague <br> & Ibu Montague</p>
+                    </div>
+                    
+                    <div class="ampersand fade-up"><h2 class="editorial-ampersand">&</h2></div>
+                    
+                    <div class="person fade-up">
+                        <div class="photo-portrait">
+                            <div class="photo-inner" style="background-image: url('assets/images/minimalist_bride_1781164868402.png');"></div>
+                        </div>
+                        <h3 class="name">Juliet Capulet</h3>
+                        <p class="parents">Putri dari Bpk. Capulet <br> & Ibu Capulet</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Details -->
+        <section class="event">
+            <div class="container">
+                <h2 class="section-title fade-up"><i>Rangkaian</i> Acara</h2>
+                
+                <div class="event-cards">
+                    <div class="event-card fade-up">
+                        <h3>Akad Nikah</h3>
+                        <p class="event-time">08:00 WIB - Selesai</p>
+                        <p class="event-date">Sabtu, 28 Oktober 2028</p>
+                        <p class="event-location"><strong>Masjid Agung</strong><br>Jl. Pernikahan No. 123, Jakarta</p>
+                        <a href="#" class="btn-outline">Lokasi Google Maps</a>
+                    </div>
+
+                    <div class="event-card fade-up">
+                        <h3>Resepsi Pernikahan</h3>
+                        <p class="event-time">11:00 WIB - 14:00 WIB</p>
+                        <p class="event-date">Sabtu, 28 Oktober 2028</p>
+                        <p class="event-location"><strong>Grand Hotel Ballroom</strong><br>Jl. Resepsi No. 456, Jakarta</p>
+                        <a href="#" class="btn-outline">Lokasi Google Maps</a>
+                    </div>
+                </div>
+
+                <!-- Countdown -->
+                <div class="countdown-wrapper fade-up">
+                    <div class="countdown-box"><span id="days">00</span><p>Hari</p></div>
+                    <div class="countdown-box"><span id="hours">00</span><p>Jam</p></div>
+                    <div class="countdown-box"><span id="minutes">00</span><p>Menit</p></div>
+                    <div class="countdown-box"><span id="seconds">00</span><p>Detik</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery (Editorial Masonry Style) -->
+        <section class="gallery">
+            <div class="container">
+                <h2 class="section-title fade-up">Jejak <i>Kasih</i></h2>
+                
+                <!-- Story Timeline -->
+                <div class="story-timeline fade-up">
+                    <div class="story-item">
+                        <h3 class="story-title">Pertemuan</h3>
+                        <span class="story-date">Awal 2024</span>
+                        <p class="story-text">Kami tidak bertemu lewat rencana besar. Hanya sebuah pertemuan sederhana. Namun dari sana, percakapan kecil berubah menjadi rasa nyaman. Yang diam-diam tumbuh dari hati.</p>
+                    </div>
+                    <div class="story-item">
+                        <h3 class="story-title">Menjalin Hubungan</h3>
+                        <span class="story-date">April 2024</span>
+                        <p class="story-text">Hari demi hari, kami belajar saling mengenal. Bukan hanya tentang bahagia, tetapi juga tentang perbedaan, luka dan doa. Karena cinta bukan tentang kesempurnaan. Melainkan tentang saling bertahan.</p>
+                    </div>
+                    <div class="story-item">
+                        <h3 class="story-title">Lamaran</h3>
+                        <span class="story-date">17 Juli 2024</span>
+                        <p class="story-text">Dengan keyakinan yang semakin kuat dan restu dari kedua orang tua. Kami mengikat sebuah janji dalam pertunangan 💍. Sebagai langkah serius menuju masa depan bersama.</p>
+                    </div>
+                    <div class="story-item">
+                        <h3 class="story-title">Menikah</h3>
+                        <span class="story-date">1 Juni 2026</span>
+                        <p class="story-text">Kini dengan niat yang sama dan doa yang menyertai, kami memilih untuk menyempurnakan perjalanan ini denga sebuah ikatan suci pernikahan. Sebagai awal baru untuk berbagi hidup, tumbuh dan menua bersama.</p>
+                    </div>
+                </div>
+
+                <!-- Lightbox Gallery -->
+                <div class="editorial-gallery">
+                    <div class="gallery-item item-large fade-up" style="background-image: url('assets/images/minimalist_hero_1781164833630.png'); cursor:pointer;" onclick="openLightbox('assets/images/minimalist_hero_1781164833630.png', '')"></div>
+                    <div class="gallery-item item-tall fade-up" style="background-image: url('assets/images/minimalist_bride_1781164868402.png'); cursor:pointer;" onclick="openLightbox('assets/images/minimalist_bride_1781164868402.png', '')"></div>
+                    <div class="gallery-item item-wide fade-up" style="background-image: url('assets/images/minimalist_rings_1781165264237.png'); cursor:pointer;" onclick="openLightbox('assets/images/minimalist_rings_1781165264237.png', '')"></div>
+                    <div class="gallery-item item-small fade-up" style="background-image: url('assets/images/minimalist_groom_1781164854582.png'); cursor:pointer;" onclick="openLightbox('assets/images/minimalist_groom_1781164854582.png', '')"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Digital Envelope -->
+        <section class="envelope">
+            <div class="container fade-up">
+                <h2 class="section-title">Kado <i>Pernikahan</i></h2>
+                <p class="desc">Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Dan jika memberi adalah ungkapan tanda kasih Anda, Anda dapat memberi kado secara cashless.</p>
+                
+                <button class="btn-primary" id="btn-gift" style="margin-top: 30px;">Kirim Kado</button>
+                
+                <div id="gift-info" class="gift-details hidden">
+                    <div class="bank-card">
+                        <!-- Logo BCA -->
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Bank_Central_Asia.svg" alt="Logo BCA" class="bank-logo">
+                        <p class="acc-number" id="rek1">1234 5678 90</p>
+                        <p class="acc-name">a.n Romeo Montague</p>
+                        <button class="btn-copy" onclick="copyRek('rek1')">Salin Nomor Rekening</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP & Wishes -->
+        <section class="rsvp fade-up">
+            <div class="container">
+                <h2 class="section-title">Kehadiran <i>&</i> Ucapan</h2>
+                <form id="rsvp-form" class="form-container">
+                    <div class="input-group">
+                        <input type="text" placeholder="Nama Anda" required>
+                    </div>
+                    <div class="input-group">
+                        <select required>
+                            <option value="" disabled selected>Apakah Anda akan hadir?</option>
+                            <option value="yes">Ya, Saya akan hadir</option>
+                            <option value="no">Maaf, Saya tidak bisa hadir</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <select required>
+                            <option value="1">1 Orang</option>
+                            <option value="2">2 Orang</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <textarea placeholder="Tuliskan doa & ucapan untuk kami..." rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Kirim Konfirmasi</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Terima Kasih</p>
+            <h2 class="editorial-title">R & J</h2>
+            <div class="watermark">&copy; 2026 Diginvit.com</div>
+        </footer>
+
+    </main>
+
+    <!-- Lightbox Container -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" class="lightbox-content" src="" alt="Gallery Image">
+        <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+
+    <!-- Audio Player (Hidden visually) -->
+    <audio id="bg-music" loop>
+        <source src="assets/audio/beautiful_in_white.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Floating Audio Control -->
+    <button id="audio-ctrl" class="audio-btn hidden" aria-label="Toggle Music">🎵</button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
